@@ -25,7 +25,7 @@
     flex-direction: column;
     justify-content: start;
     align-items: start;
-    row-gap: 0.6rem;
+    row-gap: 1rem;
 }
 
 .hero-title-container{
@@ -33,18 +33,18 @@
     height: auto;
 }
 .hero-title-container h1{
-    color: #1B0B17;
+    color: #180c15;
     font-size: 2rem;
     letter-spacing: 0.05rem;
 }
 
 .hero-description-container{
-    width: 50%;
+    width: 70%;
     height: auto;
 }
 .hero-description-container p{
     color: #3D223C;
-    line-height: 1.4rem;
+    line-height: 1.6rem;
 
 }
 
@@ -159,7 +159,7 @@ background-image: url(./images/Case\ COver.png);
     height: auto; 
 }
 .project-description-container p{
-    color: #b2b2b2;
+    color: #3D223c;
     font-size: 1.2rem;
 }
 .project-tags-and-link-container{
@@ -181,8 +181,8 @@ background-image: url(./images/Case\ COver.png);
     column-gap: 1rem;
 }
 .project-tags-container button{
-background-color: #3d223c;
-color: #d9d9d9;
+background-color: #d9d9d9;
+color: #3D223C;
 padding: 0.5rem 1rem;
 border: 1px solid #646464;
 outline: none;
@@ -350,7 +350,7 @@ height: auto;
         width: 100%;
         height: auto;
         padding: 3rem 1rem 3rem 1rem;
-        background-color: #180c15;
+        background-color: #F8F8F8;
         color: blue;
         display: flex;
         flex-direction: row;
@@ -367,7 +367,7 @@ height: auto;
         width: 100%;
         height: auto;
         padding: 2rem  1rem 5rem 1rem;
-        background-color: #180c15;
+        background-color: #F8F8F8;
         color: blue;
         display: flex;
         flex-direction: column;
@@ -384,7 +384,7 @@ height: auto;
         justify-content: start;
         align-items: start;
         padding: 2rem 1rem 4rem 1rem;
-        background-color: #180c15;
+        background-color: #F8F8F8;
         color: aqua;
         row-gap: 1rem;
     }
@@ -406,9 +406,28 @@ height: auto;
         justify-content: start;
         align-items: start;
         row-gap: 1rem;
-        background-color: #181216;
+        background-color: #180c15;
         border: 1px solid #646464;
         border-radius: 1.5rem;
         padding: 1.5rem;
     }
+
+    .publication-title-container h1{
+        color: white;
+        font-size: 1.2rem;
+        font-weight: 500;font-style: ;
+    }
+    
+    
+    .publication-description-container p{
+        color: #B2B2B2;
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+    }
+    
+    
+    .publication-link-container a{
+        color: white;
+    }
+    
 }    
