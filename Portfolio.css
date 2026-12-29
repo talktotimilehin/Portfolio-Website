@@ -397,6 +397,9 @@ button:focus-visible{
 .project-media-img--co-ride{
     background-image: url("./images/Coride\ banner.png"), linear-gradient(135deg, #E6E9F6, #E6DFE1);
 }
+.project-media-img--vocal-coach{
+    background-image: url("./images/Behance\ cover\ ·\ 808×632.png"), linear-gradient(135deg, #E6E9F6, #E6DFE1);
+}
 
 .project-media:hover .project-media-img,
 .project-media:focus-visible .project-media-img{
